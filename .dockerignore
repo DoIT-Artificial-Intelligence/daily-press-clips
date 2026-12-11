@@ -1,0 +1,12 @@
+.git
+.venv
+__pycache__
+*.docx
+*.md
+.google_token.json
+.google_client_token.json
+.env
+Dockerfile
+.dockerignore
+dev
+.terraform

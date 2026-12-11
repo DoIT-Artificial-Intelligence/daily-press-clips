@@ -1,0 +1,45 @@
+# Generated reports
+daily*.md
+daily*.docx
+
+conductor/
+
+*.jpg
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Environment variables
+.env
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+playwright/.local-browsers
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# Google Auth
+.google_token.json
+.google_client_token.json
+
+# Temporary test scripts
+test_*.py
+
+# Article cache
+dev/.cache/
